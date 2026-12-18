@@ -14,7 +14,11 @@ Reinforcement learning brings a fundamentally different approach to topology opt
 
 Modules:
 * Topology optimization (structural mechanics)
-* Offshore pipelay dynamics → now in [Ocean Intella](https://github.com/gigatskhondia/ocean_intella) 
+  * RL/GA/FEM
+  * autonomous robotic assembly (future feature)
+  * plasticity/electroplasticity (future feature)
+* Offshore pipelay dynamics → now in [Ocean Intella](https://github.com/gigatskhondia/ocean_intella)
+  * dynamics
  
 Design philosophy:
 * Open source — fully customizable, no black boxes
