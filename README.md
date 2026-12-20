@@ -20,7 +20,7 @@ Modules:
 * Offshore pipelay dynamics → now in [Ocean Intella](https://github.com/gigatskhondia/ocean_intella)
   * dynamics
  
-As to applications, subsea infrastructure, Arctic zones, radiation-contaminated areas, and orbital assets are physically hostile or inaccessible to human crews. Autonomous physical AI is often the only viable way to build or maintain assets there. In this regard, integrating generative structural design (Gigala), high-consequence physics simulation (Ocean Intella), and robotic control (Agent-Builder) provides a closed autonomous engineering loop.
+In physically hostile or inaccessible environments—such as subsea infrastructure, Arctic zones, radiation-contaminated sites, and orbital assets—autonomous physical AI is often the only viable way to build and maintain critical systems. Integrating generative structural design (Gigala), high-consequence physics simulation (Ocean Intella), and robotic control (Agent-Builder) creates a closed-loop autonomous engineering workflow for these extreme domains.
  
 Design philosophy:
 * Open source — fully customizable, no black boxes
